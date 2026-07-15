@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hello, I'm [Your Name]
 
-<!--
-**67010918047/67010918047** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
+- นักศึกษา/นักพัฒนาด้าน IT สนใจด้าน Software Development และ Cloud Technology
+- เรียนรู้การพัฒนา Web, Database และ System Infrastructure
+- ชอบพัฒนาโปรเจกต์เพื่อเพิ่มทักษะด้านเทคโนโลยี
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Programming: Python, Java, JavaScript, HTML, CSS
+- Database: MySQL, PostgreSQL
+- Tools: Git, GitHub, Docker
+- Cloud: AWS / Azure / Google Cloud
+- OS: Windows, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+### 🌐 Web Application
+- พัฒนาเว็บไซต์ด้วย HTML, CSS, JavaScript
+- เชื่อมต่อ Database และจัดการข้อมูล
+
+### 📱 Mobile Application
+- พัฒนาแอปด้วย Flutter / Android Studio
+
+### ☁️ Cloud & DevOps
+- ทดลองใช้งาน Cloud Services
+- ใช้ Git และ CI/CD ในการพัฒนา
+
+## 🎓 Education
+- [ชื่อสถาบัน]
+- สาขา [เทคโนโลยีสารสนเทศ / วิทยาการคอมพิวเตอร์]
+
+## 📫 Contact
+- Email: [your email]
+- LinkedIn: [your profile]
+- GitHub: [your username]
